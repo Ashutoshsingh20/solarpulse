@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SolarPulse</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="logo">SolarPulse</div>
+      <p>Live ops pulse with assets, tickets, and energy logs.</p>
+      <div id="health" class="pill">...</div>
+    </header>
+    <section class="grid" id="metrics"></section>
+    <section class="cards">
+      <article class="card">
+        <h2>Assets</h2>
+        <form id="asset-form">
+          <input name="name" placeholder="Name" required />
+          <input name="type" placeholder="Type" required />
+          <input name="location" placeholder="Location" required />
+          <button>Add Asset</button>
+        </form>
+        <ul id="assets"></ul>
+      </article>
+      <article class="card">
+        <h2>Tickets</h2>
+        <form id="ticket-form">
+          <input name="title" placeholder="Issue" required />
+          <input name="location" placeholder="Location" required />
+          <button>Create Ticket</button>
+        </form>
+        <ul id="tickets"></ul>
+      </article>
+      <article class="card">
+        <h2>Energy Logs</h2>
+        <form id="energy-form">
+          <input name="site" placeholder="Site" required />
+          <input name="kwh" placeholder="kWh" type="number" step="0.1" required />
+          <button>Log kWh</button>
+        </form>
+        <ul id="energy"></ul>
+      </article>
+    </section>
+  </div>
+  <script src="/main.js" type="module"></script>
+</body>
+</html>
